@@ -1,0 +1,12 @@
+# StreamMate's legal pages on streammatetv.app (privacy policy and terms). Deploy with:
+#   npx wrangler@4 deploy        (from this folder)
+# GitHub Pages still serves the same files at rydahdoestech.github.io/streammate-legal.
+name = "streammate-legal"
+compatibility_date = "2026-11-01"
+workers_dev = false
+routes = [{ pattern = "streammatetv.app", custom_domain = true }]
+
+[assets]
+directory = "."
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
